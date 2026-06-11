@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MyApp</string>
+    <string name="titulo">Título</string>
+    <string name="descricao">É uma moto para o dia a dia</string>
+</resources>
